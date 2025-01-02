@@ -13,6 +13,7 @@
       ```
       {
          "uuid": "String"
+         "position": int
       }
   * 실패: `400 Bad Request`
       ```
