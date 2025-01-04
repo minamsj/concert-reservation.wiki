@@ -66,6 +66,7 @@
    ```
       {
          "concertId": int,
+         "schedules_id": int,
          "seat_num": int,
          "userId": "String"
       }
